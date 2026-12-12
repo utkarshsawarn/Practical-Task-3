@@ -96,7 +96,7 @@ All the plots below were taken from my Google Colab run.
 
 ## Links
 
-* Google Colab: add your Colab share link
+* Google Colab: https://colab.research.google.com/drive/1VXay5LEDhVgupLLXnugYwWsyucgwGMQK
 
 ## How to run it
 
